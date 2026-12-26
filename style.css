@@ -121,7 +121,7 @@ a:hover{
 #flag{
     height: 16px;
     width: 21px;
-    background-image: url(/icons/american\ flag.webp);
+    background-image: url(icons/american-flag.webp);
     background-size: cover;
 }
 #langbut{
@@ -135,7 +135,7 @@ a:hover{
 #cart{
     height: 45px;
     width: 80px;
-    background-image: url(/icons/Screenshot\ 2024-05-15\ at\ 1.25.40\ AM.png);
+    background-image: url(icons/icon-sprite.png);
     background-size: cover;
 }
 
@@ -165,7 +165,7 @@ a:hover{
 }
 .mainImage{
     height: 600px;
-    background-image: linear-gradient(to bottom, rgba(226, 230, 230, 0), rgba(226, 230, 230, 0), rgba(226, 230, 230, 1)), url(/images/71YTsbTxBsL._SX3000_.jpg);
+    background-image: linear-gradient(to bottom, rgba(226, 230, 230, 0), rgba(226, 230, 230, 0), rgba(226, 230, 230, 1)), url(images/71YTsbTxBsL._SX3000_.jpg);
     background-size: cover;
     position: relative;
 }
@@ -266,35 +266,35 @@ h2{
 }
 #prod1{
     width: 156px;
-    background-image: url(/images/1.jpeg);
+    background-image: url(images/1.jpeg);
     background-size: contain;
 }#prod2{
     width: 92px;
-    background-image: url(/images/2.jpeg);
+    background-image: url(images/2.jpeg);
     background-size: contain;
 }#prod3{
     width: 103px;
-    background-image: url(/images/3.jpeg);
+    background-image: url(images/3.jpeg);
     background-size: contain;
 }#prod4{
     width: 194px;
-    background-image: url(/images/4.jpeg);
+    background-image: url(images/4.jpeg);
     background-size: contain;
 }#prod5{
     width: 53px;
-    background-image: url(/images/5.jpeg);
+    background-image: url(images/5.jpeg);
     background-size: contain;
 }#prod6{
     width: 90px;
-    background-image: url(/images/6.jpeg);
+    background-image: url(images/6.jpeg);
     background-size: contain;
 }#prod17{
     width: 82px;
-    background-image: url(/images/7.jpeg);
+    background-image: url(images/7.jpeg);
     background-size: contain;
 }#prod8{
     width: 249px;
-    background-image: url(/images/8.jpeg);
+    background-image: url(images/8.jpeg);
     background-size: contain;
 }
 .book{
@@ -310,26 +310,26 @@ h2{
     justify-content: space-evenly;
 }
 #book1{
-    background-image: url(/images/book1.jpeg);
+    background-image: url(images/book1.jpeg);
     background-size: contain;
 }#book2{
-    background-image: url(/images/book2.jpeg);
+    background-image: url(images/book2.jpeg);
     background-size: contain;
 }#book3{
-    background-image: url(/images/book3.jpeg);
+    background-image: url(images/book3.jpeg);
     background-size: contain;
 }#book4{
-    background-image: url(/images/book4.jpeg);
+    background-image: url(images/book4.jpeg);
     background-size: contain;
 }#book5{
-    background-image: url(/images/book5.jpeg);
+    background-image: url(images/book5.jpeg);
     background-size: contain;
 }#book6{
-    background-image: url(/images/book6.jpg);
+    background-image: url(images/book6.jpg);
     background-size: contain;
 }
 #book7{
-    background-image: url(/images/book7.jpeg);
+    background-image: url(images/book7.jpeg);
     background-size: contain;
 }
 
